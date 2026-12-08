@@ -1,0 +1,4 @@
+Contact: tel:+6281296238817
+Expires: 2027-12-31T23:59:00+07:00
+Canonical: https://dupoin.web.id/.well-known/security.txt
+Preferred-Languages: id, en

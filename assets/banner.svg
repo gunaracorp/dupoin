@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#04090f"/>
+      <stop offset="100%" stop-color="#0b1725"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3fc0c8">
+        <animate attributeName="stop-color" values="#3fc0c8;#2dd4bf;#f2b544;#3fc0c8" dur="8s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#f2b544">
+        <animate attributeName="stop-color" values="#f2b544;#3fc0c8;#2dd4bf;#f2b544" dur="8s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+    <linearGradient id="line" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3fc0c8" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#3fc0c8" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#3fc0c8" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="orb1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#3fc0c8" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#3fc0c8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orb2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#f2b544" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#f2b544" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="300" fill="url(#bg)"/>
+
+  <!-- orb bergerak -->
+  <circle r="220" cx="180" cy="80" fill="url(#orb1)">
+    <animate attributeName="cx" values="180;320;180" dur="14s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="80;160;80" dur="14s" repeatCount="indefinite"/>
+  </circle>
+  <circle r="260" cx="1020" cy="240" fill="url(#orb2)">
+    <animate attributeName="cx" values="1020;880;1020" dur="17s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="240;150;240" dur="17s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- grid halus -->
+  <g stroke="#ffffff" stroke-opacity="0.05">
+    <line x1="0" y1="75" x2="1200" y2="75"/><line x1="0" y1="150" x2="1200" y2="150"/><line x1="0" y1="225" x2="1200" y2="225"/>
+    <line x1="150" y1="0" x2="150" y2="300"/><line x1="300" y1="0" x2="300" y2="300"/><line x1="450" y1="0" x2="450" y2="300"/>
+    <line x1="600" y1="0" x2="600" y2="300"/><line x1="750" y1="0" x2="750" y2="300"/><line x1="900" y1="0" x2="900" y2="300"/><line x1="1050" y1="0" x2="1050" y2="300"/>
+  </g>
+
+  <!-- garis chart berdenyut -->
+  <path d="M80 210 L160 190 L230 200 L300 170 L370 185 L440 155 L510 168 L580 140 L650 150 L720 125 L790 138 L860 112 L930 122 L1000 98 L1070 108 L1140 88"
+        fill="none" stroke="url(#line)" stroke-width="2.5" stroke-linecap="round">
+    <animate attributeName="stroke-dasharray" values="0 1200;1200 0" dur="5s" repeatCount="indefinite"/>
+  </path>
+  <circle cx="1140" cy="88" r="5" fill="#f2b544">
+    <animate attributeName="r" values="4;7;4" dur="1.6s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="1;0.4;1" dur="1.6s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- judul -->
+  <text x="70" y="118" font-family="Segoe UI, Arial, sans-serif" font-size="58" font-weight="800" fill="#eef6fa" letter-spacing="-1">Dupoin <tspan fill="#3fc0c8">Futures</tspan></text>
+  <text x="72" y="160" font-family="Segoe UI, Arial, sans-serif" font-size="24" fill="#9fb2c1">Next.js 15 · TypeScript Strict · App Router · SEO Full-Autopilot</text>
+
+  <!-- pill -->
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700">
+    <rect x="72" y="185" width="196" height="34" rx="17" fill="rgba(63,192,200,0.12)" stroke="#3fc0c8" stroke-opacity="0.5"/>
+    <text x="90" y="207" fill="#3fc0c8">◉ JSON-LD × 4 Schema</text>
+    <rect x="282" y="185" width="172" height="34" rx="17" fill="rgba(63,192,200,0.12)" stroke="#3fc0c8" stroke-opacity="0.5"/>
+    <text x="300" y="207" fill="#3fc0c8">◉ llms.txt Native</text>
+    <rect x="468" y="185" width="210" height="34" rx="17" fill="rgba(242,181,68,0.10)" stroke="#f2b544" stroke-opacity="0.5"/>
+    <text x="486" y="207" fill="#f2b544">◉ OG Image Auto-Generate</text>
+  </g>
+
+  <!-- garis bawah beranimasi -->
+  <rect x="0" y="296" width="1200" height="4" fill="url(#glow)"/>
+</svg>
